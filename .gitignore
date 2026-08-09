@@ -1,0 +1,45 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# ---- Data / models (large, generated) ----
+data/gestures/**/*.npy
+data/gestures/labels.json
+models/*.keras
+models/*.h5
+models/*.tflite
+models/*.pb
+models/training_report.json
+models/gesture_labels.json
+!models/.gitkeep
+
+# ---- Frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+frontend/public/models/hand_landmarker.task
+
+# ---- Docs / reports ----
+docs/*.docx
+docs/figures/*.png
+!docs/figures/.gitkeep
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log

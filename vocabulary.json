@@ -1,0 +1,177 @@
+{
+  "hello": {
+    "phrase": "Hello",
+    "description": "Open palm raised at chest height, rotate the wrist side to side.",
+    "category": "greeting"
+  },
+  "goodbye": {
+    "phrase": "Goodbye",
+    "description": "Open palm raised, wave the whole hand back and forth.",
+    "category": "greeting"
+  },
+  "thank you": {
+    "phrase": "Thank you",
+    "description": "Flat open hand touches the chin then moves forward and down toward the other person.",
+    "category": "greeting"
+  },
+  "please": {
+    "phrase": "Please",
+    "description": "Flat open palm makes a circular motion on the chest.",
+    "category": "greeting"
+  },
+  "yes": {
+    "phrase": "Yes",
+    "description": "Closed fist moves up and down in a nodding motion.",
+    "category": "basic"
+  },
+  "no": {
+    "phrase": "No",
+    "description": "Index and middle fingers extended form a 'V', then close together toward the thumb.",
+    "category": "basic"
+  },
+  "help": {
+    "phrase": "I need help",
+    "description": "Closed fist on the open palm of the other hand, lift both hands together.",
+    "category": "emergency"
+  },
+  "water": {
+    "phrase": "Water",
+    "description": "Hand forms a 'W' (index, middle, ring extended) and taps the chin.",
+    "category": "daily"
+  },
+  "food": {
+    "phrase": "Food",
+    "description": "Fingertips of a flat hand (palm up) tap the mouth several times.",
+    "category": "daily"
+  },
+  "eat": {
+    "phrase": "Eat",
+    "description": "Flat hand with fingertips together moves toward the mouth.",
+    "category": "daily"
+  },
+  "drink": {
+    "phrase": "Drink",
+    "description": "Hand forms a 'C' shape and moves toward the mouth as if holding a cup.",
+    "category": "daily"
+  },
+  "good": {
+    "phrase": "Good",
+    "description": "Flat hand touches the chin and moves forward and down.",
+    "category": "emotion"
+  },
+  "bad": {
+    "phrase": "Bad",
+    "description": "Flat hand with fingers spread touches the chin, palm facing down, then turns over.",
+    "category": "emotion"
+  },
+  "happy": {
+    "phrase": "Happy",
+    "description": "Open palm brushes upward across the chest in a circular motion.",
+    "category": "emotion"
+  },
+  "sad": {
+    "phrase": "Sad",
+    "description": "Open hand with fingers spread moves down over the face.",
+    "category": "emotion"
+  },
+  "sorry": {
+    "phrase": "Sorry",
+    "description": "Closed fist makes a circular motion over the chest.",
+    "category": "emotion"
+  },
+  "mother": {
+    "phrase": "Mother",
+    "description": "Open hand with thumb extended, thumb taps the chin.",
+    "category": "family"
+  },
+  "father": {
+    "phrase": "Father",
+    "description": "Open hand with thumb extended, thumb taps the forehead.",
+    "category": "family"
+  },
+  "friend": {
+    "phrase": "Friend",
+    "description": "Two index fingers hooked together, pull apart.",
+    "category": "social"
+  },
+  "school": {
+    "phrase": "School",
+    "description": "Open palm on the back of the other hand (palm down), clap then drop.",
+    "category": "education"
+  },
+  "home": {
+    "phrase": "Home",
+    "description": "Fingertips touch near the mouth, then move to the cheek.",
+    "category": "daily"
+  },
+  "work": {
+    "phrase": "Work",
+    "description": "Both closed fists tap together knuckle to knuckle twice.",
+    "category": "daily"
+  },
+  "love": {
+    "phrase": "Love",
+    "description": "Cross both arms over the chest with closed fists.",
+    "category": "emotion"
+  },
+  "stop": {
+    "phrase": "Stop",
+    "description": "Flat hand with fingers together, palm facing forward, held still.",
+    "category": "command"
+  },
+  "go": {
+    "phrase": "Go",
+    "description": "Index fingers point forward, move both hands forward in the direction of movement.",
+    "category": "command"
+  },
+  "come": {
+    "phrase": "Come",
+    "description": "Index fingers point forward, then move both hands toward the body.",
+    "category": "command"
+  },
+  "look": {
+    "phrase": "Look",
+    "description": "'V' shape formed by index and middle fingers points toward the eyes, then forward.",
+    "category": "command"
+  },
+  "listen": {
+    "phrase": "Listen",
+    "description": "Index finger points to the ear, then forward.",
+    "category": "command"
+  },
+  "understand": {
+    "phrase": "I understand",
+    "description": "Index finger taps the forehead, then moves forward and out.",
+    "category": "cognition"
+  },
+  "question": {
+    "phrase": "Question",
+    "description": "Index finger draws a question-mark shape in the air in front of the chest.",
+    "category": "cognition"
+  },
+  "name": {
+    "phrase": "What is your name",
+    "description": "Form an 'H' with both index and middle fingers, tap the two fingers together twice.",
+    "category": "social"
+  },
+  "milk": {
+    "phrase": "Milk",
+    "description": "Closed fist opens and closes like milking a cow.",
+    "category": "daily"
+  },
+  "learn": {
+    "phrase": "Learn",
+    "description": "Open palm moves from the book toward the forehead.",
+    "category": "education"
+  },
+  "sleep": {
+    "phrase": "Sleep",
+    "description": "Open palm with fingers together, place on the side of the head and tilt.",
+    "category": "daily"
+  },
+  "more": {
+    "phrase": "More",
+    "description": "Fingertips of both hands touch together repeatedly.",
+    "category": "basic"
+  }
+}
